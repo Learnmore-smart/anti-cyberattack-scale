@@ -6,8 +6,10 @@
 [![Scope](https://img.shields.io/badge/scope-defensive%20security-blue.svg)](#defensive-use-boundary)
 [![Coverage](https://img.shields.io/badge/coverage-web%20%C2%B7%20agents%20%C2%B7%20MCP%20%C2%B7%20PDF-success.svg)](ANTI_CYBERATTACK_SCALE.md)
 [![Validation](https://img.shields.io/badge/approach-test%20every%20control-critical.svg)](#how-to-use-it)
+[![Live documentation](https://img.shields.io/badge/docs-live%20site-informational.svg)](https://learnmore-smart.github.io/anti-cyberattack-scale/)
 
-> **Read the full scale:** [`ANTI_CYBERATTACK_SCALE.md`](ANTI_CYBERATTACK_SCALE.md)
+> **Read the full scale:** [`ANTI_CYBERATTACK_SCALE.md`](ANTI_CYBERATTACK_SCALE.md)  
+> **Live documentation:** <https://learnmore-smart.github.io/anti-cyberattack-scale/>
 
 ---
 
