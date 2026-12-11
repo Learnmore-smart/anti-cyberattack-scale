@@ -1,0 +1,29 @@
+# OS/editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+
+# Local AI/project memory (internal working notes, not part of the public artifact)
+.ai/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Build/cache noise
+node_modules/
+dist/
+build/
+coverage/
+.cache/
+.pytest_cache/
+__pycache__/
+
+# GitHub Pages local build artifacts
+_site/
+.jekyll-cache/
+.jekyll-metadata

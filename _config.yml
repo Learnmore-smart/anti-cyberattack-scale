@@ -1,0 +1,10 @@
+title: Anti-Cyberattack Scale
+description: Defensive maturity model for web applications, AI agents, developer workflows, and document pipelines
+theme: jekyll-theme-cayman
+markdown: kramdown
+plugins:
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+  collections: false
+show_downloads: false
