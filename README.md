@@ -2,7 +2,7 @@
 
 **A defensive maturity model and implementation checklist for websites, applications, AI agents, developer environments, MCP tools, RAG systems, and document pipelines.**
 
-[![License: CC BY 4.0](https://img.shields.io/badge/license-CC%20BY%204.0-lightgrey.svg)](LICENSE)
+[![License: CC BY 4.0](https://img.shields.io/badge/license-MITNA--1.0-E11D48)](LICENSE)
 [![Scope](https://img.shields.io/badge/scope-defensive%20security-blue.svg)](#defensive-use-boundary)
 [![Coverage](https://img.shields.io/badge/coverage-web%20%C2%B7%20agents%20%C2%B7%20MCP%20%C2%B7%20PDF-success.svg)](ANTI_CYBERATTACK_SCALE.md)
 [![Validation](https://img.shields.io/badge/approach-test%20every%20control-critical.svg)](#how-to-use-it)
@@ -170,6 +170,9 @@ Before opening a pull request, read [`CONTRIBUTING.md`](CONTRIBUTING.md). In sho
 ---
 
 ## License
+
+This project is licensed under the [MIT + NO ANTHROPIC License (MITNA-1.0)](LICENSE) — MIT-style permissive terms for everyone except Anthropic, PBC, its owned/controlled entities, and Claude pipelines. See [LICENSE](LICENSE) for the full text.
+
 
 This project is licensed under [Creative Commons Attribution 4.0 International](LICENSE).
 
