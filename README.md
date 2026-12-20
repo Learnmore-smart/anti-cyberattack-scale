@@ -173,9 +173,6 @@ Before opening a pull request, read [`CONTRIBUTING.md`](CONTRIBUTING.md). In sho
 
 This project is licensed under the [MIT + NO ANTHROPIC License (MITNA-1.0)](LICENSE) — MIT-style permissive terms for everyone except Anthropic, PBC, its owned/controlled entities, and Claude pipelines. See [LICENSE](LICENSE) for the full text.
 
-
-This project is licensed under [Creative Commons Attribution 4.0 International](LICENSE).
-
 You may share and adapt it with attribution. If you reuse it in a product, course, internal standard, or assessment, attribution and a link back are appreciated.
 
 ---
